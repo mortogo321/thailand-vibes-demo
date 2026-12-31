@@ -21,7 +21,7 @@
     "quality": "bun run lint && bun run typecheck && bun run test"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.12",
     "concurrently": "^10.0.5",
     "typescript": "~5.9.3"
   }
